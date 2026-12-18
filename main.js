@@ -84,7 +84,7 @@ module.exports = class PoiStampPlugin extends Plugin {
 
   stamp(editor, view, identity) {
     const ts = Math.floor(Date.now() / 1000);
-    editor.replaceSelection(`[${identity}] ${ts} `);
+    editor.replaceSelection(`[[${identity}]] ${ts} `);
     const file = view.file;
     if (file) {
       appendTrail(identity, file.path);
