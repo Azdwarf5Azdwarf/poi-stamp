@@ -1,9 +1,9 @@
 {
   "id": "poi-stamp",
   "name": "Poi Stamp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "minAppVersion": "1.0.0",
-  "description": "Stamp identity marks and leave trails in ~/.poi/trail",
+  "description": "Stamp poi/sprite identities with unix timestamps — syncs across devices",
   "author": "Altair",
-  "isDesktopOnly": true
+  "isDesktopOnly": false
 }
